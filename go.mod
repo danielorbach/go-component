@@ -14,7 +14,7 @@ require (
 	go.opentelemetry.io/otel/sdk v1.48.0
 	go.opentelemetry.io/otel/trace v1.48.0
 	gocloud.dev v0.50.0
-	gocloud.dev/pubsub/kafkapubsub v0.49.0
+	gocloud.dev/pubsub/kafkapubsub v0.50.0
 	google.golang.org/grpc v1.85.0
 	gopkg.in/yaml.v3 v3.0.1
 )
